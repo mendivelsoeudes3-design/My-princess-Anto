@@ -1,1 +1,96 @@
-<h1>Hola ❤️</h1>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Mi Princesa 💗</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:linear-gradient(135deg,#ffd6e7,#ffc0cb);
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+overflow:hidden;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:25px;
+box-shadow:0 0 20px rgba(0,0,0,.2);
+text-align:center;
+max-width:420px;
+z-index:2;
+}
+
+img{
+width:220px;
+border-radius:20px;
+margin-bottom:15px;
+}
+
+input{
+padding:10px;
+border-radius:12px;
+border:2px solid pink;
+width:180px;
+}
+
+button{
+margin-top:15px;
+padding:12px 25px;
+border:none;
+border-radius:15px;
+background:#ff5b8d;
+color:white;
+font-size:17px;
+cursor:pointer;
+}
+
+#contenido{
+display:none;
+}
+
+.corazon{
+position:absolute;
+font-size:25px;
+animation:subir 7s linear infinite;
+}
+
+@keyframes subir{
+0%{transform:translateY(100vh);}
+100%{transform:translateY(-120vh);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="card" id="login">
+
+<img src="pusheen.jpg">
+
+<h2>💗 Bienvenida Mi Princesa 💗</h2>
+
+<p>Ingresa nuestro código secreto</p>
+
+<input id="codigo" placeholder="12/07">
+
+<br>
+
+<button onclick="entrar()">Entrar</button>
+
+</div>
+
+<div class="card" id="contenido">
+
+<h1>Te Amo ❤️</h1>
+
+<p>
+Gracias por existir.<br><br>
+  y
+Cada carta que escriba aquí será
